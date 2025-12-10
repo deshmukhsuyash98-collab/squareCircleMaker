@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  height: 100vh;
+  width: 100vw;
+  background: linear-gradient(135deg, #e3fdfd, #ffe6fa);
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+}
+.inputContainer {
+  width: 100%;
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+  justify-content: center;
+  align-items: center;
+}
+#input,
+#size {
+  width: 20%;
+  padding: 14px 18px;
+  font-size: 1.1rem;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 16px;
+  transition: 0.2s ease;
+}
+#input:focus,
+#size:focus {
+  box-shadow: 0 0 8px rgba(74, 144, 226, 0.4);
+}
+#shape {
+  padding: 14px 18px;
+  font-size: 1.1rem;
+  border-radius: 14px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.8);
+}
+#color {
+  width: 7%;
+  height: 45px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: transparent;
+  padding: 2px;
+  transition: 0.2s ease;
+}
+#color:hover {
+  transform: scale(1.1);
+}
+#button {
+  padding: 12px 24px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  background: #6effd0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+  font-weight: 600;
+}
+#button:hover {
+  background: #4bf6be;
+  transform: translateY(-2px);
+}
+#boxContainer {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-top: 10px;
+}
+.square {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 500;
+  font-size: 16px;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.square:hover,
+.circle:hover {
+  transform: scale(1.07);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+.circle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 500;
+  font-size: 16px;
+  color: white;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.boxShape{
+  color:white;
+  justify-content: center;
+  align-items: center;
+}
